@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "item": "minecraft:bowl"
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "brewinandchewin:kimchi"
+    },
+    {
+      "item": "farmersdelight:cabbage_leaf"
+    },
+    {
+      "item": "cavernsdelight:roasted_cave_mushrooms"
+    },
+    {
+      "item": "farmersdelight:smoked_ham"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "cavernsbrewin:deepslate_sauerkraut_pot"
+  }
+}

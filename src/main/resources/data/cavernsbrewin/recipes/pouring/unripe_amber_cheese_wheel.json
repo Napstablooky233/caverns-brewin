@@ -1,0 +1,13 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "amount": 1000,
+  "container": {
+    "item": "minecraft:honeycomb"
+  },
+  "filling": false,
+  "fluid": "cavernsbrewin:amber_cheese_fluid",
+  "output": {
+    "item": "cavernsbrewin:unripe_amber_cheese_wheel"
+  },
+  "strict": false
+}

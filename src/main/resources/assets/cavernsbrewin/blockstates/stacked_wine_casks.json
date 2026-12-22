@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cavernsbrewin:block/stacked_wine_casks",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "cavernsbrewin:block/stacked_wine_casks",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cavernsbrewin:block/stacked_wine_casks",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cavernsbrewin:block/stacked_wine_casks",
+      "y": 270
+    }
+  }
+}

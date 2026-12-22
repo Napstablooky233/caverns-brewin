@@ -1,0 +1,30 @@
+# Gradle / build output
+.gradle/
+build/
+out/
+mcmodsrepo/
+
+# Local runtime directories
+run/
+run-data/
+
+# Local-only dependency jars (not redistributed in this repository)
+libs/
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+bin/
+eclipse/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.log

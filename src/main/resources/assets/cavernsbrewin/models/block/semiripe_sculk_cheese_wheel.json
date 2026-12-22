@@ -1,0 +1,36 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "cavernsbrewin:block/semiripe_sculk_cheese_wheel_side",
+    "top": "cavernsbrewin:block/semiripe_sculk_cheese_wheel_top",
+    "side": "cavernsbrewin:block/semiripe_sculk_cheese_wheel_side",
+    "bottom": "cavernsbrewin:block/semiripe_sculk_cheese_wheel_bottom"
+  },
+  "elements": [
+    {
+      "from": [2, 0, 2],
+      "to": [14, 6, 14],
+      "faces": {
+        "down": {
+          "texture": "#bottom",
+          "cullface": "down"
+        },
+        "up": {
+          "texture": "#top"
+        },
+        "north": {
+          "texture": "#side"
+        },
+        "south": {
+          "texture": "#side"
+        },
+        "west": {
+          "texture": "#side"
+        },
+        "east": {
+          "texture": "#side"
+        }
+      }
+    }
+  ]
+}

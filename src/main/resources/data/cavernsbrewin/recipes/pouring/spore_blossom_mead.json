@@ -1,0 +1,10 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "amount": 250,
+  "filling": true,
+  "fluid": "cavernsbrewin:spore_blossom_mead",
+  "output": {
+    "item": "cavernsbrewin:spore_blossom_mead"
+  },
+  "strict": false
+}

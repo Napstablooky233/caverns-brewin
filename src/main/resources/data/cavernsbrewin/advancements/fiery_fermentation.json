@@ -1,0 +1,33 @@
+{
+  "parent": "cavernsbrewin:first_cavern_brew",
+  "display": {
+    "icon": {
+      "item": "cavernsbrewin:cinder_pepper_firewater"
+    },
+    "title": {
+      "translate": "advancements.cavernsbrewin.fiery_fermentation.title"
+    },
+    "description": {
+      "translate": "advancements.cavernsbrewin.fiery_fermentation.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "fiery_delight": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cavernsbrewin:cinder_pepper_firewater",
+              "cavernsbrewin:cinder_cheese_fondue"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

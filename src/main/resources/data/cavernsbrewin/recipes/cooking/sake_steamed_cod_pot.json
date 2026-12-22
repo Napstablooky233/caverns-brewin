@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "item": "minecraft:bowl"
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "cavernsbrewin:cavern_sake"
+    },
+    {
+      "item": "cavernsdelight:salt_cured_cod"
+    },
+    {
+      "item": "cavernsdelight:amber_cap_mushroom"
+    },
+    {
+      "item": "cavernsdelight:cave_wasabi"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "cavernsbrewin:sake_steamed_cod_pot"
+  }
+}

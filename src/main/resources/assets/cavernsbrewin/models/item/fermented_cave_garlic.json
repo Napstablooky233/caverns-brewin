@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cavernsbrewin:item/fermented_cave_garlic"
+  }
+}

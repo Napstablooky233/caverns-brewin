@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cavernsbrewin:item/unripe_amber_cheese_wheel"
+  }
+}

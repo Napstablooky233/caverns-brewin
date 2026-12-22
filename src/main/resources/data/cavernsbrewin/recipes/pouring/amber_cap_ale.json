@@ -1,0 +1,10 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "amount": 250,
+  "filling": true,
+  "fluid": "cavernsbrewin:amber_cap_ale",
+  "output": {
+    "item": "cavernsbrewin:amber_cap_ale"
+  },
+  "strict": false
+}

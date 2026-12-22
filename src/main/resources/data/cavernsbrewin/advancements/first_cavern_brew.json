@@ -1,0 +1,41 @@
+{
+  "parent": "cavernsbrewin:root",
+  "display": {
+    "icon": {
+      "item": "cavernsbrewin:glow_berry_cider"
+    },
+    "title": {
+      "translate": "advancements.cavernsbrewin.first_cavern_brew.title"
+    },
+    "description": {
+      "translate": "advancements.cavernsbrewin.first_cavern_brew.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "any_cavern_brew": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cavernsbrewin:glow_berry_cider",
+              "cavernsbrewin:amber_cap_ale",
+              "cavernsbrewin:deepslate_stout",
+              "cavernsbrewin:amethyst_sparkling_wine",
+              "cavernsbrewin:spore_blossom_mead",
+              "cavernsbrewin:cinder_pepper_firewater",
+              "cavernsbrewin:sculk_absinthe",
+              "cavernsbrewin:miner_grog",
+              "cavernsbrewin:stalactite_spring_white",
+              "cavernsbrewin:mossy_copper_stout"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

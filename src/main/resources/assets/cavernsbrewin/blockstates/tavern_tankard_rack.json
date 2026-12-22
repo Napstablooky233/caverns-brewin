@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "cavernsbrewin:block/tavern_tankard_rack",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "cavernsbrewin:block/tavern_tankard_rack",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "cavernsbrewin:block/tavern_tankard_rack",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "cavernsbrewin:block/tavern_tankard_rack",
+      "y": 270
+    }
+  }
+}

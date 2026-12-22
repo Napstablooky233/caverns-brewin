@@ -1,0 +1,26 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "item": "minecraft:bowl"
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "cavernsbrewin:sculk_cheese_wedge"
+    },
+    {
+      "item": "cavernsbrewin:amber_cheese_wedge"
+    },
+    {
+      "item": "cavernsdelight:cinder_pepper"
+    },
+    {
+      "item": "cavernsdelight:roasted_cave_garlic"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "item": "cavernsbrewin:cinder_cheese_fondue"
+  }
+}

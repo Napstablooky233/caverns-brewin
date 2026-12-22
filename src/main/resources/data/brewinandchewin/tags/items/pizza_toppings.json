@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "cavernsdelight:amber_cap_mushroom",
+    "cavernsdelight:cave_garlic",
+    "cavernsdelight:cinder_pepper",
+    "cavernsbrewin:pickled_amber_caps",
+    "cavernsbrewin:fermented_cave_garlic"
+  ]
+}

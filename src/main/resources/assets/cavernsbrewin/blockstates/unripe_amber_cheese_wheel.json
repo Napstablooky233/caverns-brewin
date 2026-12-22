@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "cavernsbrewin:block/unripe_amber_cheese_wheel"
+    },
+    "age=1": {
+      "model": "cavernsbrewin:block/semiripe_amber_cheese_wheel"
+    }
+  }
+}
