@@ -1,0 +1,19 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "cavernsbrewin:sculk_cheese_wheel"
+    }
+  ],
+  "result": [
+    {
+      "item": {
+        "id": "cavernsbrewin:sculk_cheese_wedge",
+        "count": 4
+      }
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knife"
+  }
+}

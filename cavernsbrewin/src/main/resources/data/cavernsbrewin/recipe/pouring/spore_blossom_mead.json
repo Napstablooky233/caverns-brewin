@@ -1,0 +1,12 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "fluid": {
+    "amount": 250,
+    "id": "cavernsbrewin:spore_blossom_mead"
+  },
+  "output": {
+    "id": "cavernsbrewin:spore_blossom_mead",
+    "count": 1
+  },
+  "unit": "millibuckets"
+}

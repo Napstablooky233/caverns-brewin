@@ -1,0 +1,46 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="cavernsbrewin"
+version="1.4.0+1.21.1-neoforge"
+displayName="Cavern's Brewin'"
+logoFile="cavernsbrewin_logo.png"
+authors="Napstablooky233 with Gemini&Deepseek"
+description='''Underground brewing and cheese-aging addon for Cavern's Delight and Brewin' And Chewin'.'''
+
+[[dependencies.cavernsbrewin]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.219,21.2)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.cavernsbrewin]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.cavernsbrewin]]
+modId="farmersdelight"
+type="required"
+versionRange="[1.3.4,2)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.cavernsbrewin]]
+modId="cavernsdelight"
+type="required"
+versionRange="[2.6.0+1.21.1-neoforge]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.cavernsbrewin]]
+modId="brewinandchewin"
+type="required"
+versionRange="[4.5.0,4.6)"
+ordering="AFTER"
+side="BOTH"

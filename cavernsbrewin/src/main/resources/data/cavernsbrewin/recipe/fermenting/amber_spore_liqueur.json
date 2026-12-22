@@ -1,0 +1,33 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "cavernsdelight:amber_spore_iced_tea"
+    },
+    {
+      "item": "cavernsdelight:amber_cap_mushroom"
+    },
+    {
+      "item": "minecraft:spore_blossom"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    }
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "cavernsbrewin:amber_spore_liqueur"
+  },
+  "temperature": 4,
+  "fermenting_time": 4800,
+  "category": "drinks",
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "tag": "#brewinandchewin:mead"
+    },
+    "unit": "millibuckets"
+  },
+  "unit": "millibuckets"
+}

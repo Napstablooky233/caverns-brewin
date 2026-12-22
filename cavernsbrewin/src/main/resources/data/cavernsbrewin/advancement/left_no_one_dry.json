@@ -1,0 +1,34 @@
+{
+  "parent": "cavernsbrewin:first_cavern_brew",
+  "display": {
+    "icon": {
+      "id": "cavernsbrewin:mossy_copper_stout",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.cavernsbrewin.left_no_one_dry.title"
+    },
+    "description": {
+      "translate": "advancements.cavernsbrewin.left_no_one_dry.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "new_brews": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cavernsbrewin:stalactite_spring_white",
+              "cavernsbrewin:mossy_copper_stout"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

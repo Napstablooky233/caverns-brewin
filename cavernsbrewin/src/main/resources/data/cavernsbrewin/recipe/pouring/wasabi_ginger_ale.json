@@ -1,0 +1,12 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "fluid": {
+    "amount": 250,
+    "id": "cavernsbrewin:wasabi_ginger_ale"
+  },
+  "output": {
+    "id": "cavernsbrewin:wasabi_ginger_ale",
+    "count": 1
+  },
+  "unit": "millibuckets"
+}

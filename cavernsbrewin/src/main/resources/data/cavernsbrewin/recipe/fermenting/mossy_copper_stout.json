@@ -1,0 +1,33 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "minecraft:moss_block"
+    },
+    {
+      "item": "cavernsdelight:roasted_cave_mushrooms"
+    },
+    {
+      "item": "cavernsdelight:cave_garlic"
+    },
+    {
+      "item": "minecraft:wheat"
+    }
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "cavernsbrewin:mossy_copper_stout"
+  },
+  "temperature": 3,
+  "fermenting_time": 4800,
+  "category": "drinks",
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "tag": "#brewinandchewin:beer"
+    },
+    "unit": "millibuckets"
+  },
+  "unit": "millibuckets"
+}

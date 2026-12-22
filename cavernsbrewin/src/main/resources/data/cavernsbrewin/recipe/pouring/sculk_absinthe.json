@@ -1,0 +1,12 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "fluid": {
+    "amount": 250,
+    "id": "cavernsbrewin:sculk_absinthe"
+  },
+  "output": {
+    "id": "cavernsbrewin:sculk_absinthe",
+    "count": 1
+  },
+  "unit": "millibuckets"
+}

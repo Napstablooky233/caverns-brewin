@@ -1,0 +1,12 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "fluid": {
+    "amount": 250,
+    "id": "cavernsbrewin:mossy_copper_stout"
+  },
+  "output": {
+    "id": "cavernsbrewin:mossy_copper_stout",
+    "count": 1
+  },
+  "unit": "millibuckets"
+}

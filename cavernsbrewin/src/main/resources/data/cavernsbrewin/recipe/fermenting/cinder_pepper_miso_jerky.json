@@ -1,0 +1,25 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "cavernsdelight:cinder_pepper"
+    },
+    {
+      "item": "cavernsdelight:blazing_pepper_jerky"
+    },
+    {
+      "item": "cavernsdelight:cave_garlic"
+    },
+    {
+      "item": "cavernsdelight:wasabi_paste"
+    }
+  ],
+  "result": {
+    "id": "cavernsbrewin:cinder_pepper_miso_jerky",
+    "count": 2
+  },
+  "temperature": 5,
+  "fermenting_time": 4800,
+  "category": "meals"
+}

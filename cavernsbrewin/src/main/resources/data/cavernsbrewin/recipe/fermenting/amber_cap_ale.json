@@ -1,0 +1,33 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "cavernsdelight:amber_cap_mushroom"
+    },
+    {
+      "item": "cavernsdelight:amber_cap_mushroom"
+    },
+    {
+      "item": "cavernsdelight:cave_garlic"
+    },
+    {
+      "item": "minecraft:wheat"
+    }
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "cavernsbrewin:amber_cap_ale"
+  },
+  "temperature": 3,
+  "fermenting_time": 4800,
+  "category": "drinks",
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "tag": "#brewinandchewin:beer"
+    },
+    "unit": "millibuckets"
+  },
+  "unit": "millibuckets"
+}

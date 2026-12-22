@@ -1,0 +1,28 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "id": "minecraft:bowl",
+    "count": 1
+  },
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "cavernsbrewin:amber_cheese_wedge"
+    },
+    {
+      "item": "cavernsbrewin:pickled_amber_caps"
+    },
+    {
+      "item": "cavernsdelight:blazing_pepper_jerky"
+    },
+    {
+      "item": "cavernsdelight:roasted_cave_garlic"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "id": "cavernsbrewin:tavern_cavern_platter",
+    "count": 1
+  }
+}

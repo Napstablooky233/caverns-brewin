@@ -1,0 +1,12 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "fluid": {
+    "amount": 250,
+    "id": "cavernsbrewin:deepslate_stout"
+  },
+  "output": {
+    "id": "cavernsbrewin:deepslate_stout",
+    "count": 1
+  },
+  "unit": "millibuckets"
+}

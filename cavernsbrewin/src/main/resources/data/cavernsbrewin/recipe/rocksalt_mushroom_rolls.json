@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "farmersdelight:wheat_dough"
+    },
+    {
+      "item": "cavernsdelight:roasted_cave_mushrooms"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    },
+    {
+      "item": "cavernsdelight:cave_garlic"
+    }
+  ],
+  "result": {
+    "id": "cavernsbrewin:rocksalt_mushroom_rolls",
+    "count": 2
+  }
+}

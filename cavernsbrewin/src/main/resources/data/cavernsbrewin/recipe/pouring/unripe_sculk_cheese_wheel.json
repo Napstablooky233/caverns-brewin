@@ -1,0 +1,17 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "container": {
+    "id": "minecraft:honeycomb",
+    "count": 1
+  },
+  "fluid": {
+    "amount": 1000,
+    "id": "cavernsbrewin:sculk_cheese_fluid"
+  },
+  "output": {
+    "id": "cavernsbrewin:unripe_sculk_cheese_wheel",
+    "count": 1
+  },
+  "can_fill": false,
+  "unit": "millibuckets"
+}

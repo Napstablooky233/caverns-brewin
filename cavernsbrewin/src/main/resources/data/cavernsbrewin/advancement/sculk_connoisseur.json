@@ -1,0 +1,33 @@
+{
+  "parent": "cavernsbrewin:first_cavern_brew",
+  "display": {
+    "icon": {
+      "id": "cavernsbrewin:sculk_absinthe",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.cavernsbrewin.sculk_connoisseur.title"
+    },
+    "description": {
+      "translate": "advancements.cavernsbrewin.sculk_connoisseur.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "sculk_absinthe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "cavernsbrewin:sculk_absinthe"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

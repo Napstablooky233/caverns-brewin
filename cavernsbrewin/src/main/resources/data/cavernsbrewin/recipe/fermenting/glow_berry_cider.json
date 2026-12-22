@@ -1,0 +1,33 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "cavernsdelight:sliced_glow_berries"
+    },
+    {
+      "item": "cavernsdelight:sliced_glow_berries"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:honeycomb"
+    }
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "cavernsbrewin:glow_berry_cider"
+  },
+  "temperature": 3,
+  "fermenting_time": 4800,
+  "category": "drinks",
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "tag": "#c:water"
+    },
+    "unit": "millibuckets"
+  },
+  "unit": "millibuckets"
+}

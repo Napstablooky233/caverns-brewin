@@ -1,0 +1,12 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "fluid": {
+    "amount": 250,
+    "id": "cavernsbrewin:stalactite_spring_white"
+  },
+  "output": {
+    "id": "cavernsbrewin:stalactite_spring_white",
+    "count": 1
+  },
+  "unit": "millibuckets"
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:book"
+    },
+    {
+      "item": "brewinandchewin:tankard"
+    }
+  ],
+  "result": {
+    "id": "cavernsbrewin:cavern_brewers_journal",
+    "count": 1
+  }
+}

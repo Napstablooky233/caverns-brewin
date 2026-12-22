@@ -1,0 +1,33 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "cavernsdelight:cave_wasabi"
+    },
+    {
+      "item": "cavernsdelight:sliced_glow_berries"
+    },
+    {
+      "item": "farmersdelight:rice"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "cavernsbrewin:cavern_sake"
+  },
+  "temperature": 2,
+  "fermenting_time": 4800,
+  "category": "drinks",
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "tag": "#brewinandchewin:rice_wine"
+    },
+    "unit": "millibuckets"
+  },
+  "unit": "millibuckets"
+}

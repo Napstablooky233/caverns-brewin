@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "cavernsbrewin:amber_cheese_wedge"
+    }
+  },
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "result": {
+    "id": "cavernsbrewin:amber_cheese_wheel",
+    "count": 1
+  },
+  "show_notification": true
+}

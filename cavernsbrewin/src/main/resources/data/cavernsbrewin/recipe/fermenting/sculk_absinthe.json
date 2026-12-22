@@ -1,0 +1,31 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 2.0,
+  "ingredients": [
+    {
+      "item": "cavernsdelight:sculk_cheese"
+    },
+    {
+      "item": "cavernsdelight:lichen_paste"
+    },
+    {
+      "item": "minecraft:echo_shard"
+    },
+    []
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "cavernsbrewin:sculk_absinthe"
+  },
+  "temperature": 1,
+  "fermenting_time": 9600,
+  "category": "drinks",
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "tag": "#brewinandchewin:vodka"
+    },
+    "unit": "millibuckets"
+  },
+  "unit": "millibuckets"
+}

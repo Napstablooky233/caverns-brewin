@@ -1,0 +1,33 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.5,
+  "ingredients": [
+    {
+      "item": "cavernsdelight:cinder_pepper"
+    },
+    {
+      "item": "cavernsdelight:cinder_pepper"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    {
+      "item": "cavernsdelight:blazing_pepper_jerky"
+    }
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "cavernsbrewin:cinder_pepper_firewater"
+  },
+  "temperature": 5,
+  "fermenting_time": 4800,
+  "category": "drinks",
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "tag": "#brewinandchewin:vodka"
+    },
+    "unit": "millibuckets"
+  },
+  "unit": "millibuckets"
+}

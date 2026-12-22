@@ -1,0 +1,12 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "fluid": {
+    "amount": 250,
+    "id": "cavernsbrewin:miner_grog"
+  },
+  "output": {
+    "id": "cavernsbrewin:miner_grog",
+    "count": 1
+  },
+  "unit": "millibuckets"
+}

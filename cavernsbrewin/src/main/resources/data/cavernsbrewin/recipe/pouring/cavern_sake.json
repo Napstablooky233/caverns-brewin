@@ -1,0 +1,12 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "fluid": {
+    "amount": 250,
+    "id": "cavernsbrewin:cavern_sake"
+  },
+  "output": {
+    "id": "cavernsbrewin:cavern_sake",
+    "count": 1
+  },
+  "unit": "millibuckets"
+}

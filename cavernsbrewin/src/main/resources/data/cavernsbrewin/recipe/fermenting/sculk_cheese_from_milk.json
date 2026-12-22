@@ -1,0 +1,31 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.5,
+  "ingredients": [
+    {
+      "item": "cavernsdelight:sculk_cheese"
+    },
+    {
+      "item": "minecraft:sculk"
+    },
+    {
+      "item": "cavernsdelight:lichen_paste"
+    },
+    []
+  ],
+  "result": {
+    "amount": 1000,
+    "id": "cavernsbrewin:sculk_cheese_fluid"
+  },
+  "temperature": 1,
+  "fermenting_time": 9600,
+  "category": "meals",
+  "base_fluid": {
+    "amount": 1000,
+    "ingredient": {
+      "tag": "#c:milk"
+    },
+    "unit": "millibuckets"
+  },
+  "unit": "millibuckets"
+}

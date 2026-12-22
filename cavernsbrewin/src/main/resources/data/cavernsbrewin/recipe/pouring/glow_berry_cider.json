@@ -1,0 +1,12 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "fluid": {
+    "amount": 250,
+    "id": "cavernsbrewin:glow_berry_cider"
+  },
+  "output": {
+    "id": "cavernsbrewin:glow_berry_cider",
+    "count": 1
+  },
+  "unit": "millibuckets"
+}

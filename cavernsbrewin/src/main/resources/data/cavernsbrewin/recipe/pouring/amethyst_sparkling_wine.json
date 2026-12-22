@@ -1,0 +1,12 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "fluid": {
+    "amount": 250,
+    "id": "cavernsbrewin:amethyst_sparkling_wine"
+  },
+  "output": {
+    "id": "cavernsbrewin:amethyst_sparkling_wine",
+    "count": 1
+  },
+  "unit": "millibuckets"
+}

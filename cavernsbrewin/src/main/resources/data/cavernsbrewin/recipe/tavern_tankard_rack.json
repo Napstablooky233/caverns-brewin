@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TTT",
+    "SSS"
+  ],
+  "key": {
+    "T": {
+      "item": "brewinandchewin:tankard"
+    },
+    "S": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "result": {
+    "id": "cavernsbrewin:tavern_tankard_rack",
+    "count": 1
+  }
+}

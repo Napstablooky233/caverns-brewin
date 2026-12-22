@@ -1,0 +1,24 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "farmersdelight:pie_crust"
+    },
+    {
+      "item": "cavernsdelight:amber_cap_mushroom"
+    },
+    {
+      "item": "cavernsbrewin:amber_cheese_wedge"
+    },
+    {
+      "item": "cavernsdelight:cave_honey_milk"
+    }
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "id": "cavernsbrewin:amber_curd_mushroom_pie",
+    "count": 1
+  }
+}

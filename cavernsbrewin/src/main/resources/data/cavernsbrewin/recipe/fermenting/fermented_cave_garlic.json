@@ -1,0 +1,25 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "cavernsdelight:cave_garlic"
+    },
+    {
+      "item": "cavernsdelight:cave_garlic"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "cavernsdelight:lichen_paste"
+    }
+  ],
+  "result": {
+    "id": "cavernsbrewin:fermented_cave_garlic",
+    "count": 2
+  },
+  "temperature": 4,
+  "fermenting_time": 4800,
+  "category": "meals"
+}

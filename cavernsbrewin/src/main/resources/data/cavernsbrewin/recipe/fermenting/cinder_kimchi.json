@@ -1,0 +1,23 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "ingredients": [
+    {
+      "item": "brewinandchewin:kimchi"
+    },
+    {
+      "item": "cavernsdelight:cinder_pepper"
+    },
+    {
+      "item": "cavernsdelight:cave_garlic"
+    },
+    []
+  ],
+  "result": {
+    "id": "cavernsbrewin:cinder_kimchi",
+    "count": 2
+  },
+  "temperature": 5,
+  "fermenting_time": 4800,
+  "category": "meals"
+}
