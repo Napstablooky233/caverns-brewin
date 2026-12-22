@@ -1,4 +1,8 @@
-# Cavern's Brewin' · 洞穴豪饮
+<p align="center">
+  <img src="src/main/resources/cavernsbrewin_logo.png" width="256" alt="Cavern's Brewin' · 洞穴豪饮 Logo">
+</p>
+
+<h1 align="center">Cavern's Brewin' · 洞穴豪饮</h1>
 
 ## 版本下载 / Downloads
 
