@@ -1,0 +1,27 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "fermentingtime": 4800,
+  "ingredients": [
+    {
+      "item": "cavernsdelight:cave_herb_tea"
+    },
+    {
+      "item": "cavernsdelight:roasted_cave_garlic"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "item": "cavernsbrewin:miner_grog"
+  },
+  "temperature": 4,
+  "fluiditem": {
+    "item": "brewinandchewin:saccharine_rum"
+  },
+  "container": {
+    "item": "brewinandchewin:tankard"
+  }
+}

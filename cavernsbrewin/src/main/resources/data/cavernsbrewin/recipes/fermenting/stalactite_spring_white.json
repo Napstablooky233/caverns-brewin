@@ -1,0 +1,30 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "fermentingtime": 4800,
+  "ingredients": [
+    {
+      "item": "minecraft:pointed_dripstone"
+    },
+    {
+      "item": "minecraft:calcite"
+    },
+    {
+      "item": "minecraft:snowball"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "item": "cavernsbrewin:stalactite_spring_white"
+  },
+  "temperature": 2,
+  "fluiditem": {
+    "item": "brewinandchewin:rice_wine"
+  },
+  "container": {
+    "item": "brewinandchewin:tankard"
+  }
+}

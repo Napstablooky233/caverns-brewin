@@ -1,0 +1,25 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "fermentingtime": 4800,
+  "ingredients": [
+    {
+      "item": "cavernsdelight:cave_wasabi"
+    },
+    {
+      "item": "cavernsdelight:wasabi_paste"
+    },
+    {
+      "item": "minecraft:kelp"
+    },
+    {
+      "item": "farmersdelight:cooked_rice"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "count": 2,
+    "item": "cavernsbrewin:pickled_wasabi_stems"
+  },
+  "temperature": 2
+}

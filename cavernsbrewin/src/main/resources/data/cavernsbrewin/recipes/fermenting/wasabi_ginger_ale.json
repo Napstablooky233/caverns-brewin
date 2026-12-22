@@ -1,0 +1,30 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "fermentingtime": 4800,
+  "ingredients": [
+    {
+      "item": "cavernsdelight:cave_wasabi"
+    },
+    {
+      "item": "cavernsdelight:wasabi_paste"
+    },
+    {
+      "item": "cavernsdelight:amethyst_rock_candy"
+    },
+    {
+      "item": "minecraft:wheat"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "item": "cavernsbrewin:wasabi_ginger_ale"
+  },
+  "temperature": 3,
+  "fluiditem": {
+    "item": "brewinandchewin:beer"
+  },
+  "container": {
+    "item": "brewinandchewin:tankard"
+  }
+}

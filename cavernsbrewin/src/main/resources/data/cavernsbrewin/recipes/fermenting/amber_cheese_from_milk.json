@@ -1,0 +1,27 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "fermentingtime": 9600,
+  "ingredients": [
+    {
+      "item": "cavernsdelight:amber_cap_mushroom"
+    },
+    {
+      "item": "cavernsdelight:cave_garlic"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "item": "cavernsbrewin:unripe_amber_cheese_wheel"
+  },
+  "temperature": 3,
+  "fluiditem": {
+    "item": "minecraft:milk_bucket"
+  },
+  "container": {
+    "item": "minecraft:honeycomb"
+  }
+}

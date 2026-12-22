@@ -1,0 +1,27 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "fermentingtime": 4800,
+  "ingredients": [
+    {
+      "item": "cavernsdelight:amethyst_rock_candy"
+    },
+    {
+      "item": "cavernsdelight:amethyst_soda"
+    },
+    {
+      "item": "cavernsdelight:sliced_glow_berries"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "item": "cavernsbrewin:amethyst_sparkling_wine"
+  },
+  "temperature": 2,
+  "fluiditem": {
+    "item": "minecraft:water_bucket"
+  },
+  "container": {
+    "item": "brewinandchewin:tankard"
+  }
+}

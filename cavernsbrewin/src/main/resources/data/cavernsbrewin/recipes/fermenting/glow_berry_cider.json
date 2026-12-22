@@ -1,0 +1,30 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "fermentingtime": 4800,
+  "ingredients": [
+    {
+      "item": "cavernsdelight:sliced_glow_berries"
+    },
+    {
+      "item": "cavernsdelight:sliced_glow_berries"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:honeycomb"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "item": "cavernsbrewin:glow_berry_cider"
+  },
+  "temperature": 3,
+  "fluiditem": {
+    "item": "minecraft:water_bucket"
+  },
+  "container": {
+    "item": "brewinandchewin:tankard"
+  }
+}

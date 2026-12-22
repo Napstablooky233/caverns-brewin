@@ -1,0 +1,13 @@
+{
+  "type": "cavernsbrewin:cave_front",
+  "biomes": "minecraft:lush_caves",
+  "step": "underground_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "templates": [
+    "cavernsbrewin:underground_tavern_lush",
+    "cavernsbrewin:underground_tavern_izakaya"
+  ],
+  "min_y": -44,
+  "max_y": 36
+}

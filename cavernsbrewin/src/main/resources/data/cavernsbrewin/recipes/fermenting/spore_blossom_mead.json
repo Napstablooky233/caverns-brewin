@@ -1,0 +1,27 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "fermentingtime": 4800,
+  "ingredients": [
+    {
+      "item": "cavernsdelight:spore_blossom_tea"
+    },
+    {
+      "item": "minecraft:moss_block"
+    },
+    {
+      "item": "cavernsdelight:cave_honey_milk"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "item": "cavernsbrewin:spore_blossom_mead"
+  },
+  "temperature": 2,
+  "fluiditem": {
+    "item": "brewinandchewin:mead"
+  },
+  "container": {
+    "item": "brewinandchewin:tankard"
+  }
+}

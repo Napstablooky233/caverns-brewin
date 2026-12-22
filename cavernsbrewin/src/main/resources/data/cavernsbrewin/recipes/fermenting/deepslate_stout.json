@@ -1,0 +1,27 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "fermentingtime": 4800,
+  "ingredients": [
+    {
+      "item": "cavernsdelight:deepslate_coffee"
+    },
+    {
+      "item": "cavernsdelight:roasted_cave_mushrooms"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "item": "cavernsbrewin:deepslate_stout"
+  },
+  "temperature": 4,
+  "fluiditem": {
+    "item": "brewinandchewin:strongroot_ale"
+  },
+  "container": {
+    "item": "brewinandchewin:tankard"
+  }
+}

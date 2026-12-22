@@ -1,0 +1,22 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "experience": 1.0,
+  "fermentingtime": 4800,
+  "ingredients": [
+    {
+      "item": "brewinandchewin:jerky"
+    },
+    {
+      "item": "cavernsdelight:glow_berry_jam"
+    },
+    {
+      "item": "cavernsdelight:roasted_amethyst_nuts"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "count": 2,
+    "item": "cavernsbrewin:glow_berry_kombucha_jerky"
+  },
+  "temperature": 3
+}
